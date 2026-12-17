@@ -2,7 +2,7 @@
   <img src="images/banner.svg" alt="Devarshi Trivedi, Full Stack Engineer" width="100%">
 </p>
 
-Hi, I'm Devarshi. I build both halves of a product: Go and Python services behind Vue and Nuxt interfaces, the ETL pipelines that feed them, and the CI that keeps them honest. I work as a Software Developer at Improwised Technologies in Rajkot, India.
+Hi, I'm Devarshi. I build web products end to end: Go and Python services behind Vue and Nuxt interfaces, the ETL pipelines that feed them, and the CI that keeps them honest. I work as a Software Developer at Improwised Technologies in Rajkot, India.
 
 ### What I work on
 
